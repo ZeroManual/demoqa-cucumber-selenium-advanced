@@ -1,0 +1,1 @@
+This file is included only to demonstrate test-data folder convention in a senior Selenium framework.
